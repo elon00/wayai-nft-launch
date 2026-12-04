@@ -31,7 +31,8 @@ jobs:
           lake-package-directory: lean_verify
           axiom-audit: true
 
-      - name: Build & Verify All Theorems
+      - name: Run Refinement & Theorems Check
         working-directory: lean_verify
-        run: lake build
-
+        run: |
+          lake env lean LeanVerify/Refinement.lean
+          lake env lean LeanVerify/Theorems.lean

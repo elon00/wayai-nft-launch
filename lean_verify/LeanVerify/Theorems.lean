@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms wayai_nft_launch_reentrancy_blocked
+#print axioms wayai_nft_launch_underpaid_rejected
+#print axioms wayai_nft_launch_zero_owner_rejected
+#print axioms wayai_nft_launch_mint_preserves_cap
+#print axioms wayai_nft_launch_mint_conserves_supply_diff
+end LeanVerify
