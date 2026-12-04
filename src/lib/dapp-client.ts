@@ -206,7 +206,7 @@ export class DappClient {
     try {
       await this.validateChainId();
       const returnData = await this.rpcCall<string>('eth_call', [tx, 'latest']);
-      
+
       let gasEstimated: bigint | undefined;
       try {
         const estHex = await this.rpcCall<string>('eth_estimateGas', [tx]);
